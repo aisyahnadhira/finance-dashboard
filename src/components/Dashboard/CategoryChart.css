@@ -1,0 +1,49 @@
+.category-chart__empty {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.category-chart__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.category-chart__row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xs);
+}
+
+.category-chart__name {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.category-chart__amount {
+  font-size: 0.8125rem;
+  color: var(--color-expense-muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.category-chart__track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--color-fill);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.category-chart__fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-expense-muted);
+  min-width: 2px;
+}

@@ -1,0 +1,28 @@
+.app__main {
+  padding: var(--space-lg) var(--space-md) var(--space-xl);
+}
+
+.app__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.app__dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+@media (min-width: 960px) {
+  .app__dashboard-grid {
+    grid-template-columns: 1.25fr 1fr;
+    align-items: start;
+  }
+}
+
+.app__insights-row {
+  display: block;
+}

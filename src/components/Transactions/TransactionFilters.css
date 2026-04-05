@@ -1,0 +1,100 @@
+.tx-filters {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.tx-filters__row--grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.tx-filters__label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-xs);
+}
+
+.tx-filters__input {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+}
+
+.tx-filters__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+@media (min-width: 480px) {
+  .tx-filters__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .tx-filters__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.tx-filters__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.tx-filters__field label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.tx-filters__field select {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+}
+
+.tx-filters__exports {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-border);
+  margin-bottom: var(--space-sm);
+}
+
+.tx-filters__exports-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin-right: var(--space-xs);
+}
+
+.tx-filters__exports .btn--outline {
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.tx-filters__exports .btn--outline:hover {
+  background: var(--color-fill);
+  border-color: #a1a1aa;
+  color: var(--color-text);
+}
+
+.tx-filters__exports .btn--outline:active {
+  background: #e4e4e7;
+  border-color: #71717a;
+}

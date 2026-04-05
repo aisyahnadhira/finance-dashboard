@@ -1,0 +1,52 @@
+.summary-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+@media (min-width: 640px) {
+  .summary-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.summary-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.summary-card__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+}
+
+.summary-card__value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-top: var(--space-sm);
+  letter-spacing: -0.02em;
+}
+
+.summary-card__value--neutral {
+  color: var(--color-neutral-strong);
+}
+
+.summary-card__value--income {
+  color: var(--color-income);
+}
+
+.summary-card__value--expense {
+  color: var(--color-expense);
+}
+
+.summary-card__hint {
+  font-size: 0.8125rem;
+  color: var(--color-text-subtle);
+  margin-top: var(--space-sm);
+}

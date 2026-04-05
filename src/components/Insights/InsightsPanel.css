@@ -1,0 +1,63 @@
+.insights__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.insights__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.insights__item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.insights__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+}
+
+.insights__value {
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  line-height: 1.45;
+}
+
+.insights__months {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--color-text);
+}
+
+.insights__vs {
+  color: var(--color-text-subtle);
+  font-weight: 500;
+}
+
+.insights__sub {
+  display: block;
+  margin-top: var(--space-xs);
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.insights__amt--expense {
+  color: var(--color-expense);
+  font-weight: 600;
+}
+
+.insights__amt--income {
+  color: var(--color-income);
+  font-weight: 600;
+}

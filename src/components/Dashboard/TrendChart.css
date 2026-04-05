@@ -1,0 +1,90 @@
+.trend-chart__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.trend-chart__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.trend-chart__swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.trend-chart__swatch--income {
+  background: var(--color-income-chart);
+}
+
+.trend-chart__swatch--expense {
+  background: var(--color-expense-chart);
+}
+
+.trend-chart__swatch--balance {
+  background: var(--color-net-chart);
+}
+
+.trend-chart__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+  gap: var(--space-md);
+  align-items: end;
+}
+
+.trend-chart__col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.trend-chart__bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  width: 100%;
+  height: 140px;
+  padding: 0 var(--space-xs);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.trend-chart__bar {
+  flex: 1;
+  max-width: 22px;
+  min-height: 2px;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  background: #d4d4d8;
+}
+
+.trend-chart__bar--income {
+  background: var(--color-income-chart);
+}
+
+.trend-chart__bar--expense {
+  background: var(--color-expense-chart);
+}
+
+.trend-chart__bar--balance {
+  background: var(--color-net-chart);
+}
+
+.trend-chart__bar--balance-neg {
+  background: var(--color-expense-chart-dark);
+}
+
+.trend-chart__label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  word-break: break-word;
+}
